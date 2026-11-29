@@ -44,4 +44,4 @@ Deze opdracht is done als:
 - [ ] Je hebt een interactie met HTML, CSS en JS gebouwd volgens het 3 stappenplan
 - [ ] Je hebt aan de hand van een testplan een user test gedaan, de testresultaten gebruikt voor een nieuwe versie, en opnieuw getest
 - [ ] Je hebt de ontwerpkeuzes voor jouw UI gedocumenteerd in de Readme
-- [ ] Je hebt de feedback van de opdrachtgever verwerkt en deze getest voor eindgebruikers en je project gepresenteerd tijdens de laatste sprint review
+- [ ] Je hebt de feedback van de opdrachtgever uit sprint 4 verwerkt en deze getest voor eindgebruikers en je project gepresenteerd tijdens de laatste sprint review
