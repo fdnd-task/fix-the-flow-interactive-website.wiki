@@ -62,7 +62,7 @@ Bekijk het programma van Sprint 5 en neem belangrijke momenten en opdrachten uit
 
 
 De Sprint Review in Sprint 5 is de laatste keer dit semester dat je de opdrachtgever spreekt. 
-Kan je nu al bedenken wat je dan wil laten zien? 
+Kan je nu al bedenken wat je dan wil laten zien? Tijdens de Wrap up op woensdag 16 december ga je de Readme maken voor jouw website. Maak dit issue vast aan en plan het op de juiste dag.
 
 
 Kom je ook naar de _Inspiratie les Merlin_ van woensdag? Maak dan een _draft_ aan in je _Roadmap_ en zet het op de juiste datum. Ga je de CSS Challenge #9 en #110 doen? Plan ze dan ook in. Doorloop zo het hele programma van deze sprint. Vergelijk jouw planning met de andere studenten aan je tafel.  
