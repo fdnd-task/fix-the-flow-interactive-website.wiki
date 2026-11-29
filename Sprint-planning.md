@@ -1,11 +1,11 @@
 Je begint een project altijd met een Sprint Planning, dan weet je wat je de komende weken gaat doen en wat er van je wordt verwacht.
 
-## Aanpak
+### Aanpak
 
 Deze sprint ga je verder met de opdracht. Je gaat de feedback verwerken die je hebt gekregen tijdens de Sprint Review, en je gaat een interactie leren ontwerpen, bouwen, testen en presenteren aan de opdrachtgever. 
 
 
-# Planning maken
+## Planning maken
 
 Teken een schema op het whiteboard voor de komende 3 weken.
 Bekijk het programma van Sprint 5 en neem de belangrijke momenten en opdrachten uit het programma op in het schema.
@@ -14,7 +14,7 @@ De Sprint Review in Sprint 5 is de laatste keer dit semester dat je de opdrachtg
 Kan je nu al bedenken wat je dan wil laten zien? 
 Belangrijke momenten zijn ook de code/design reviews op vrijdag; bekijk waar die over gaan en wat je dan af zou moeten hebben... 
 
-## Deeltaken deze sprint
+### Deeltaken deze sprint
 
 Neem ook de deeltaken “UI Events”, “CSS Challenges” en “JS Fundamentals” die op het programma staan door. Bedenk wanneer je hier aan gaat werken en voeg deze toe aan het schema. Misschien ben je al een eind gekomen met de JS Fundamentals. Je kan dit nog een keer doen met de vragenlijst van Semester 1 in je achterhoofd; weet je alles van het _Document Object Model_? Wat doet de `querySelector` en een `addEventListener`? Wat is een _callback functie_ en wanneer heb je dat nodig? 
 
