@@ -71,7 +71,7 @@ Teken een Wireflow die alle mogelijke output, de belangrijkste userflow en de in
 
 
 
-## JavaScript 3 stappenplan
+## Breakdown JavaScript 3 stappenplan
 
 Voor het bouwen van de interactie heb je JavaScript nodig. Met JS kun je een *Click* of bijvoorbeeld *Drag and Drop* detecteren en daar vervolgens iets mee doen... Dit noemen we het 3 stappenplan: Eerst _selecteer_ je de elementen die je nodig hebt voor de interactie, daarna voeg je een _event_ toe om de interactie te detecteren, als laatste koppel je een _CSS class_ met een animatie of iets anders. 
 
