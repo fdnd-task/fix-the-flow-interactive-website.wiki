@@ -33,8 +33,8 @@ Koppel het project board uit de vorige sprint aan de repository van Sprint 5, en
 
 Als je het project board op *Roadmap* zet, krijg je een overzicht met je taken en een tijdsplanning. Naast _assignees_, waar we vorige sprint mee begonnen zijn, kun je taken en issues ook een _tijdspad_ geven.
 
-![](ghprojects-example-roadmap.webp)
-*De Roadmap-view van GitHub Projects geeft een overzicht van taken en tijdsplanning.*
+De Roadmap-view van GitHub Projects geeft een overzicht van taken en tijdsplanning:
+<img width="1438" alt="image" src="https://github.com/user-attachments/assets/332748e4-1c89-42f5-9465-1aba3c2f85d6" />
 
 #### Bronnen
 - [Changing the layout of a view - GitHub docs](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/changing-the-layout-of-a-view)
