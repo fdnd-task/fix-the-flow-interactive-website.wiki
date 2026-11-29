@@ -29,7 +29,7 @@ Een *User Story* is een korte beschrijving (story) van wat een gebruiker (user) 
 In een *User Story* staat niet de oplossing beschreven of hoe iets er uit moet zien. Het is een “ontwerpprobleem”. Een “User Story” beschrijft wat een gebruiker moet kunnen doen, plus het gewenste resultaat. Daarna kan je door iteratief te werken, door te ontwerpen en bouwen en testen, de beste oplossing voor het “probleem” proberen te maken. 
 
 Een *User Story* volg een vaste schrijfwijze:    
-<img width="640" alt="Als <gebruiker> wil ik <functionaliteit> zodat <meerwaarde>" src="https://github.com/user-attachments/assets/56101413-af85-4920-bf1b-f4b81c90b9e9" />
+<img width="300" alt="Als <gebruiker> wil ik <functionaliteit> zodat <meerwaarde>" src="https://github.com/user-attachments/assets/56101413-af85-4920-bf1b-f4b81c90b9e9" />
 
 
 1. Schrijf eerst wie de gebruiker is van jouw opdracht en wat de gebruiker wil bereiken, wat is de _User Goal_?
@@ -52,7 +52,7 @@ Een Wireflow toont een aantal schermen van een interactie. Het is nuttig om uit 
 
 Met een Wireflow laat je zien hoe een interactie op een pagina eruit komt te zien. Hieronder staat een voorbeeld van een wireflow van een zoekformulier om verhalen te vinden:
 
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/a6abf6e9-3118-40d2-bcd7-e0b48bc3acd2" />
+<img width="720" alt="image" src="https://github.com/user-attachments/assets/a6abf6e9-3118-40d2-bcd7-e0b48bc3acd2" />
 
 
 
