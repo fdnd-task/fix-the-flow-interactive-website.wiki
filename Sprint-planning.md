@@ -54,7 +54,7 @@ Als je op de _+_ naast een issue te klikken kan je deze inplannen. Sleep de issu
 
 #### Sprint 5 plannen
 
-Begin met een issue aanmaken met "Sprint planning in roadmap" en plan deze op vandaag in je _Roadmap_.  Maak in het issue een _task list_ met Roadmap instellen, Issues overzetten van sprint 4, en Nieuwe taken aanmaken voor sprint 5.
+Begin met een nieuw issue aanmaken met "Sprint planning in Roadmap" en plan deze op vandaag in je _Roadmap_. Maak in het issue een _task list_ met de items: Roadmap instellen, Issues overzetten van sprint 4, en Nieuwe taken aanmaken voor sprint 5.
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/a822da75-61a9-4f5f-bb76-7be568761915" />
 
 
