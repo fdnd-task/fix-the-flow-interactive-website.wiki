@@ -42,7 +42,7 @@ Voordat je issues kan plannen moet je de  _Roadmap_ van jouw projectboard goed i
 
 #### Roadmap instellen met Date fields
 
-Voordat je issues kan plannen moet je een start en eind datum aanmaken voor je Roadmap. Zet je projectboard op de _Roadmap_ view en klik op _Date fields_, voeg twee _fields_ toe door op _+ New field_ te klikken, noem ze _start_ en _end_. Zorg dat ze geselecteerd staan als _start date_ en _target date_. Nu kan je taken op een datum plannen. 
+Voordat je issues kan plannen moet je een start en eind datum aanmaken voor je Roadmap. Zet je projectboard op de _Roadmap_ view en klik op _Date fields_, voeg twee _fields_ toe door op _+ New field_ te klikken, noem ze _start_ en _end_. Zorg dat ze geselecteerd staan als _start date_ en _target date_. Nu kan je taken op een datum plannen.    
 
 Lees zo nodig deze uitleg over [The Roadmap Layout en date fields](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout) 
 
@@ -54,7 +54,7 @@ Als je op de _+_ naast een issue te klikken kan je deze inplannen. Sleep de issu
 
 #### Sprint 5 plannen
 
-Begin met een nieuw issue aanmaken met "Sprint planning in Roadmap" en plan deze op vandaag in je _Roadmap_. Maak in het issue een _task list_ met de items: Roadmap instellen, Issues overzetten van sprint 4, en Nieuwe taken aanmaken voor sprint 5.
+Begin met een nieuw issue aanmaken met "Sprint planning in Roadmap" en plan deze op vandaag in je _Roadmap_. Maak in het issue een _task list_ met de items: Roadmap instellen, Issues overzetten van sprint 4, en Nieuwe taken aanmaken voor sprint 5.   
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/a822da75-61a9-4f5f-bb76-7be568761915" />
 
 
