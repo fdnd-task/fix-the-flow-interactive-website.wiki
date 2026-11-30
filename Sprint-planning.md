@@ -13,7 +13,7 @@ Fork en Clone deze leertaak.
 
 Zet je issues in je nieuwe repo aan en voeg de issues uit de vorige sprint waar je aan wil werken toe aan je nieuwe repo (via _Transfer issue_).
 
-Koppel jouw projectboard aan de nieuwe repo door in de _Default repository_ de repo van sprint 5 te selecteren. Dit is handig want als je dan een issue aanmaakt via het projectboard komt die vanzelf in deze repo.  Dit kan je instellen bij de project settings:   
+Koppel jouw projectboard aan de nieuwe repo door in de settings voor de _Default repository_ de repo van sprint 5 te selecteren. Dit is handig want als je dan een issue aanmaakt via het projectboard komt die vanzelf in deze repo.  Dit kan je instellen bij de project settings:   
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/7a3535c6-12cd-4033-a265-d25c93a54bcc" />
 
 <!--
