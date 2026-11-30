@@ -50,7 +50,7 @@ Lees zo nodig deze uitleg over [The Roadmap Layout en date fields](https://docs.
 
 Om issues te plannen moet je projectboard op de _Roadmap_ view staan. Klik op de _+_ naast _Add item_ om bestaande issues toe te voegen.  Selecteer dan _Add item from repository_ en selecteer de issues die je net hebt toegevoegd aan de nieuwe repo. Nu zie je de issues in een lijstje staan. 
 
-Als je op de _+_ naast een issue te klikken kan je deze inplannen. Sleep de issue in de planning naar de dag dat je denkt er aan te gaan werken. Wacht heel even en dan zie je het issue op de datum verschijnen. Je kan het issue naar een andere datum slepen, en je kan het issue in de planning langer maken als je denkt er meerdere dagen aan te werken. (Heb een beetje geduld als je met de planning bezig bent, Github doet op de achtergrond van alles, dat kost soms even een momentje.) 
+Door op de _+_ naast een issue te klikken kan je deze inplannen. Sleep de issue in de planning naar de dag dat je denkt er aan te gaan werken. Wacht heel even en dan zie je het issue op de datum verschijnen. Je kan het issue naar een andere datum slepen, en je kan het issue in de planning langer maken als je denkt er meerdere dagen aan te werken. (Heb een beetje geduld als je met de planning bezig bent, Github doet op de achtergrond van alles, dat kost soms even een momentje.) 
 
 #### Sprint 5 plannen
 
