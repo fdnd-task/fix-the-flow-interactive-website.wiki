@@ -219,7 +219,8 @@ Veel code in JavaScript is niet per se fout, maar doet alleen iets anders dan je
 
 Als je je interactie hebt ontworpen in een wireflow. Kan je een breakdown maken van de HTML elementen die je nodig hebt voor de interactie, de CSS styling, en het 3 stappenplan in JS. Dat ziet er bijvoorbeeld zo uit: 
 
-![Breakdown van een interactie in HTML, CSS, JS](breakdown-interactie.jpg)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/7804f0a4-453c-4da8-975c-22c173c4abff" />
+
 
 Schrijf het plan voor je interactie in _comments_ uit in je JavaScript bestand, dat je via een `<script>` tag linkt aan je code. Als je al JavaScript uit een eerdere (video) tutorial hebt—of ChadGPT al iets voor je hebt laten schrijven—is dit het moment om dat weg te gooien, opnieuw te beginnen, en nieuwe dingen te leren.
 
