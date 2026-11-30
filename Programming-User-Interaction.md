@@ -1,7 +1,3 @@
-# Fix the Flow - Interactive Website
-
-## Programming User Interaction
-
 Leer met het JavaScript 3 stappenplan en CSS interactie coderen.
 
 ## Aanpak
