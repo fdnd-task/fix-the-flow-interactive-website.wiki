@@ -7,10 +7,14 @@ Deze sprint ga je verder met de opdracht. Je gaat de feedback verwerken die je h
 Je gaat deze sprint ook beginnen met plannen van je issues en de klussen waar je aan gaat werken. Dit doen we met behulp van de _Roadmap_ van je projectboard. 
 
 
-## Repo forken en klaarzetten
+## Repo forken en issues overzetten
 
 Fork en Clone deze leertaak. 
+
 Zet je issues in je nieuwe repo aan en voeg de issues uit de vorige sprint waar je aan wil werken toe aan je nieuwe repo (via _Transfer issue_).
+
+Koppel jouw projectboard aan de nieuwe repo door in de _Default repository_ de repo van sprint 5 te selecteren. Dit is handig want als je dan een issue aanmaakt via het projectboard komt die vanzelf in deze repo.  Dit kan je instellen bij de project settings:   
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/7a3535c6-12cd-4033-a265-d25c93a54bcc" />
 
 <!--
 ### Nieuwe code? 
@@ -24,10 +28,6 @@ Denk je dat stukken code goed genoeg zijn om mee te nemen naar deze sprint? Besp
 
 
 ## Planning maken in je projectboard
-
-Begin met voor jouw projectboard de _Default repository_ naar de repo van sprint 5 te selecteren. Dit is handig want als je dan een issue aanmaakt via het projectboard komt die vanzelf in deze repo.  Dit kan je instellen bij de project settings:   
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/7a3535c6-12cd-4033-a265-d25c93a54bcc" />
-
 
 Als je je projectboard op *Roadmap* zet, krijg je een overzicht met je taken en een tijdsplanning. Naast _assignees_, waar we vorige sprint mee begonnen zijn, kun je taken en issues ook een _tijdspad_ geven. 
 
