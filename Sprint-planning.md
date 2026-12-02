@@ -58,7 +58,7 @@ Begin met een nieuw issue aanmaken met "Sprint planning in Roadmap" en plan deze
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/a822da75-61a9-4f5f-bb76-7be568761915" />
 
 
-Bekijk het programma van Sprint 5 en neem belangrijke momenten en opdrachten uit het programma op in je _Roadmap_ en plan ze meteen in op een datem. Je hoeft niet voor alle taken meteen een issue aan te maken. Doe dat alleen als je weet dat dat nodig is. Je kan ook een _draft_ aanmaken, die kan je wel inplannen maar is nog geen echt taak. Doe dit bijvoorbeeld voor de twee code & design reviews: _Code user interaction_ en _User testing_ en plan ze in op vrijdag. 
+Bekijk het programma van Sprint 5 en neem belangrijke momenten en opdrachten uit het programma op in je _Roadmap_ en plan ze meteen in op een datum. Je hoeft niet voor alle taken meteen een issue aan te maken. Doe dat alleen als je weet dat dat nodig is. Je kan ook een _draft_ aanmaken, die kan je wel inplannen maar is nog geen echt taak. Doe dit bijvoorbeeld voor de twee code & design reviews: _Code user interaction_ en _User testing_ en plan ze in op vrijdag. 
 
 
 De Sprint Review in Sprint 5 is de laatste keer dit semester dat je de opdrachtgever spreekt. 
