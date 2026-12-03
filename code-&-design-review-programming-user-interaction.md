@@ -2,7 +2,7 @@ Deze week heb je geleerd hoe je met behulp van het _JavaScript-drie-stappenplan_
 
 ### Aanpak
 
-Vandaag voer je een Code én Design review uit in een duo voor de repo 'Fix the Flow' van twee andere duo's. Idealiter vorm je een duo met iemand uit een andere groep. Jullie bekijken gezamenlijk, met behulp van een mentor waar nodig, de code van twee andere duo's en jullie bespreken eventuele verbeterpunten. Je reviewt in totaal dus het werk van vier studenten. Deel in Teams in het Draadje 'Code & design review 4 dec' in één reactie de twee repo's van jullie duo. Reageer vervolgens met een emoji op de reactie van een ander duo die jullie gaan reviewen. Zorg ervoor dat elk duo minimaal 1x een review ontvangt. Tip: kies voor het vormen van een duo of bij het selecteren van twee duo's eens iemand anders uit dan waarmee je al veel samenwerkt. 
+Vandaag voer je een Code én Design review uit in een duo voor de repo 'Fix the Flow' van twee andere duo's. Idealiter vorm je een duo met iemand uit een andere groep. Jullie bekijken gezamenlijk, met behulp van een mentor waar nodig, de code van twee andere duo's en jullie bespreken eventuele verbeterpunten. Je reviewt in totaal dus het werk van vier studenten. Deel in Teams in het Draadje 'Code & Design review - Programming user interaction' in één reactie de twee repo's van jullie duo. Reageer vervolgens met een emoji op de reactie van een ander duo die jullie gaan reviewen. Zorg ervoor dat elk duo minimaal 1x een review ontvangt. Tip: kies voor het vormen van een duo of bij het selecteren van twee duo's eens iemand anders uit dan waarmee je al veel samenwerkt. 
 
 Gebruik de onderstaande richtlijnen voor de review. Schiet samen issues in waar nodig. Maak voor elk feedback punt een apart issue aan.
 
