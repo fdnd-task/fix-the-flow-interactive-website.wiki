@@ -2,7 +2,7 @@ Deze week heb je geleerd hoe je met behulp van het _JavaScript-drie-stappenplan_
 
 ### Aanpak
 
-Vandaag voer je een Code én Design review uit in een duo voor de repo 'Fix the Flow' van twee andere duo's. Idealiter vorm je een duo met iemand uit een andere groep. Jullie bekijken gezamenlijk, met behulp van een mentor waar nodig, de code van twee andere duo's en jullie bespreken eventuele verbeterpunten. Je reviewt in totaal dus het werk van vier studenten. 
+Vandaag voer je een Code én Design review uit in een duo voor de repo 'Fix the Flow' van twee andere duo's. Je vormt een duo met iemand uit een andere groep. Jullie bekijken gezamenlijk, met behulp van een mentor waar nodig, de code van twee andere duo's en jullie bespreken eventuele verbeterpunten. Je reviewt in totaal dus het werk van vier studenten. 
 
 Deel in Teams in het Draadje 'Code & Design review - Programming user interaction' in één reactie de twee repo's van jullie duo. Reageer vervolgens met een emoji op de reactie van een ander duo die jullie gaan reviewen. 
 
@@ -16,7 +16,7 @@ Gebruik de onderstaande richtlijnen voor de review. Schiet samen issues in waar 
 ## Code-review
 
 1.  Controleer het JavaScript-bestand en beoordeel of er duidelijke code-comments zijn toegevoegd, zoals beschreven in het kopje [Van Comments naar code](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki/programming-user-interaction#van-comments-naar-code). Zijn de comments begrijpelijk en helpen ze om de logica van de code te volgen? 
-2.   Bekijk de aangemaakte variabelen in het JavaScript-bestand. Geven de namen van de variabelen een goed beeld van wat erin wordt opgeslagen?  
+2.   Bekijk de aangemaakte variabelen in het JavaScript-bestand. Geven de namen van de variabelen een goed beeld van wat erin wordt opgeslagen?
 3. Controleer of er styling (CSS) wordt aangepast in het JavaScript-bestand. Indien dit het geval is, maak dan een issue aan om HTML, CSS en JavaScript van elkaar te scheiden in aparte bestanden. HTML moet verantwoordelijk zijn voor de structuur en inhoud van de pagina, CSS voor de opmaak en JavaScript voor de interactiviteit. Bespreek met je duo hoe je dit het beste kunt oplossen, bijvoorbeeld door gebruik te maken van de classList.toggle() methode. Wanneer CSS in JavaScript wordt aangepast, kan dit er bijvoorbeeld zo uitzien:
 
 ```js
