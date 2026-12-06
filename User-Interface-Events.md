@@ -48,7 +48,7 @@ Schrijf met je tafel 5 events op het whiteboard, die je denkt te kunnen gaan geb
 
 De meeste _events_ hebben standaard _properties_ als ze worden uitgevoerd. Zoals een _type_, _target_ en _timeStamp_
 
-```JavaScript
+```js
 button.addEventListener("click", (event) => {
   console.log(event.type);      // "click"
   console.log(event.target);    // element clicked
@@ -73,8 +73,8 @@ Gebruik bovenstaand JavaScript snippet om te loggen wat de properties
 Voor deze demo ga je loggen wat voor properties je kan gebruiken voor _mouse events_. 
 
 Lees eerst de uitleg over [Mouse events op MDN](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent).   
-Voeg aan je demo meer `console.log()` toe om te kijken wat de verschillende properties doen. Schrijf per log een comment met uitleg.    Bijvoorbeeld
-```
+Voeg aan je demo meer `console.log()` toe om te kijken wat de verschillende properties doen. Schrijf per log een comment met uitleg.    Bijvoorbeeld:
+```js
   console.log(event.screenX) //horizontale positie van de pointer
 ```
 
@@ -83,15 +83,15 @@ Tip: Je kan ook het Event object zelf loggen en bekijken wat voor properties er 
 
 ### Demo Keyboard events
 
-Voor deze demo ga je proberen toetsen te loggen met het _ keydown event_.
+Voor deze demo ga je proberen toetsen te loggen met het _keydown event_.
 
-Lees eerst de uitleg over [Keyboard events op MDN](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent). En klik door naar het _keydown event_. 
+Lees eerst de uitleg over [Keyboard events op MDN](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent) en klik door naar de pagina over het _keydown event_. 
 
 Maak een nieuwe EventListener aan voor het keydown event.   
 En probeer verschillende toetsen te loggen.    
 Probeer je naam te schrijven in de console ...    
 
-Om te checken welke properties allemaal beschikbaar zijn op het _keydown event_ kan je het Event object zelf loggen...
+Om te checken welke properties allemaal beschikbaar zijn op het _keydown event_ kan je het Event object zelf ook loggen...
 
 
 
