@@ -3,7 +3,7 @@ Als een gebruiker interactie heeft met een website, moet je goede feedback tonen
 Om een interactie te coderen gebruik je in javascript het 3 stappenplan. Eerst moet je het element in de DOM selecteren waar je iets mee wil, daarna koppel je daar een event aan, daarna kan je met een CSS class feedback tonen. 
 
 ### Aanpak
-In deze workshop ga je eerst leren wat de _EventListener_ doet en voor _events_ er in javascript bestaan. Daarna ga je oefenen met het javascript 3 stappenplan in de deeltaak UI Events. 
+In deze workshop ga je eerst leren wat de _EventListener_ doet en voor _events_ er zoal in javascript bestaan. Daarna ga je oefenen met het javascript 3 stappenplan in de deeltaak UI Events. 
 
 
 ## User Interface Events
@@ -56,7 +56,7 @@ button.addEventListener("click", (event) => {
 });
 ```
 
-### Demo Event Properties loggen
+### 🛠️ Demo Event Properties loggen
 
 Om te leren wat voor properties events hebben ga je de properties loggen in de console. 
 
@@ -68,20 +68,24 @@ Gebruik de `querySelector` om het button element op te zoeken in de DOM, en bewa
 Gebruik bovenstaand JavaScript snippet om te loggen wat de verschillende event properties doen. 
 
 
-### Demo Mouse events
+### 🛠️ Demo Mouse events
 
-Voor deze demo ga je loggen wat voor properties je kan gebruiken voor _mouse events_. 
+Voor deze demo ga je loggen wat voor properties van het _mouse events_ je zou kunnen gebruiken. 
 
 Lees eerst de uitleg over [Mouse events op MDN](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent).   
-Voeg aan je demo meer `console.log()` toe om te kijken wat de verschillende properties doen. Schrijf per log een comment met uitleg.    Bijvoorbeeld:
+Voeg aan je demo meerdere `console.log()` toe met verschillende properties. 
+Schrijf per log een comment met uitleg.    
+Bijvoorbeeld:
 ```js
   console.log(event.screenX) //horizontale positie van de pointer
 ```
 
 Tip: Je kan ook het Event object zelf loggen en bekijken wat voor properties er allemaal beschikbaar zijn in de console. 
 
+💪 Advanced: log de positie van de pointer als die over het scherm beweegt. Onderzoek welke EventListener je daarvoor kan gebruiken. 
 
-### Demo Keyboard events
+
+### 🛠️ Demo Keyboard events
 
 Voor deze demo ga je proberen toetsen te loggen met het _keydown event_.
 
@@ -93,7 +97,7 @@ Probeer je naam te schrijven in de console ...
 
 Om te checken welke properties allemaal beschikbaar zijn op het _keydown event_ kan je het Event object zelf ook loggen...
 
-
+💪 Advanced: Sla de letters die worden getypt op in een variabele en log ze als er op enter toets wordt gedrukt.
 
 
 ## Oefenen met UI Events
