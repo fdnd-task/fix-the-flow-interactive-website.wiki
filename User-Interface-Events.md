@@ -46,7 +46,7 @@ Schrijf met je tafel 5 events op het whiteboard, die je denkt te kunnen gaan geb
 
 ### Event properties
 
-De meeste _events_ hebben standaard _properties_ als ze worden uitgevoerd. Zoals _
+De meeste _events_ hebben standaard _properties_ als ze worden uitgevoerd. Zoals een _type_, _target_ en _timeStamp_
 
 ```JavaScript
 button.addEventListener("click", (event) => {
@@ -56,26 +56,40 @@ button.addEventListener("click", (event) => {
 });
 ```
 
-#### Opdracht Event Properties loggen
+#### Demo Event Properties loggen
 
 Om te leren wat voor properties events hebben ga je de properties loggen in de console. 
 
 Open je code editor en maak een blanco HTML pagina event-properties.html, en sla deze op in jouw i-love-web repo. 
-Voeg een button element aan de HTMl toe. 
-
+Voeg een button element aan de HTML toe.    
 Voeg een `<script>` en `</script>` tag onderaan de `<body>` van de HTML pagina.    
-Maak een variabele en querSelect het button element in de DOM.    
+
+Gebruik de `querySelector` om het button element op te zoeken in de DOM, en bewaar het in een variabele.    
 Gebruik bovenstaand JavaScript snippet om te loggen wat de properties 
 
 
+#### Demo Mouse events
+
+Voor deze demo ga je loggen wat voor properties je kan gebruiken voor _mouse events_. 
+
+Lees eerst de uitleg over [Mouse events op MDN](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent).   
+Voeg aan je demo meer `console.log()` toe om te kijken wat de verschillende properties doen. Schrijf per log een comment met uitleg.    Bijvoorbeeld
+```
+  console.log(event.screenX) //horizontale positie van de pointer
+```
+
+Tip: Je kan ook het `event` loggen en bekijk wat voor properties er allemaal beschikbaar zijn in de console. 
 
 
+### Demo Keyboard events
 
+Voor deze demo ga je proberen toetsen te loggen met het _ keydown event_.
 
-Mouse events
+Lees eerst de uitleg over [Keyboard events op MDN](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent). En klik door naar het _keydown event_. 
 
-### Keyboard events
-
+Maak een nieuwe EventListener aan voor het keydown event.   
+En probeer verschillende toetsen te loggen.    
+Probeer je naam te schrijven in de console ...    
 
 
 
