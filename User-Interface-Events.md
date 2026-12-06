@@ -56,7 +56,7 @@ button.addEventListener("click", (event) => {
 });
 ```
 
-#### Demo Event Properties loggen
+### Demo Event Properties loggen
 
 Om te leren wat voor properties events hebben ga je de properties loggen in de console. 
 
@@ -68,7 +68,7 @@ Gebruik de `querySelector` om het button element op te zoeken in de DOM, en bewa
 Gebruik bovenstaand JavaScript snippet om te loggen wat de properties 
 
 
-#### Demo Mouse events
+### Demo Mouse events
 
 Voor deze demo ga je loggen wat voor properties je kan gebruiken voor _mouse events_. 
 
@@ -78,7 +78,7 @@ Voeg aan je demo meer `console.log()` toe om te kijken wat de verschillende prop
   console.log(event.screenX) //horizontale positie van de pointer
 ```
 
-Tip: Je kan ook het `event` loggen en bekijk wat voor properties er allemaal beschikbaar zijn in de console. 
+Tip: Je kan ook het Event object zelf loggen en bekijken wat voor properties er allemaal beschikbaar zijn in de console. 
 
 
 ### Demo Keyboard events
@@ -90,6 +90,8 @@ Lees eerst de uitleg over [Keyboard events op MDN](https://developer.mozilla.org
 Maak een nieuwe EventListener aan voor het keydown event.   
 En probeer verschillende toetsen te loggen.    
 Probeer je naam te schrijven in de console ...    
+
+Om te checken welke properties allemaal beschikbaar zijn op het _keydown event_ kan je het Event object zelf loggen...
 
 
 
