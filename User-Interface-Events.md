@@ -27,7 +27,7 @@ showMoreButton.addEventListener('click', function(){
 ```
 
 
-### EventListener
+### De anatomie van de EventListener
 De `EventListener` in javascript 'luistert' naar wat een gebruiker doet op de website. MDN schrijft 
 > ”An EventListener is a function that is called whenever an event of the specified type occurs.”
 
@@ -37,7 +37,7 @@ De EventListener werkt als volgt:
 
 Aan een DOM element wordt een _event handler_ gekoppeld. Het _event type_ bepaalt welke interactie wordt opgevangen. De _callback function_ wordt uitgevoerd als het event plaatsvindt. Aan deze functie wordt een _event object_ meegegeven met informatie. 
 
-### Events
+### Eventtypes
 
 ### Mouse events
 
