@@ -65,7 +65,7 @@ Voeg een button element aan de HTML toe.
 Voeg een `<script>` en `</script>` tag onderaan de `<body>` van de HTML pagina.    
 
 Gebruik de `querySelector` om het button element op te zoeken in de DOM, en bewaar het in een variabele.    
-Gebruik bovenstaand JavaScript snippet om te loggen wat de properties 
+Gebruik bovenstaand JavaScript snippet om te loggen wat de verschillende event properties doen. 
 
 
 ### Demo Mouse events
