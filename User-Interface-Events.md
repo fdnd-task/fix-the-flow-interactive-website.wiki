@@ -2,7 +2,11 @@ Als een gebruiker interactie heeft met een website, moet je goede feedback tonen
 
 Om een interactie te coderen gebruik je in javascript het 3 stappenplan. Eerst moet je het element in de DOM selecteren waar je iets mee wil, daarna koppel je daar een event aan, daarna kan je met een CSS class feedback tonen. 
 
-### UI Events
+### Aanpak
+In deze workshop ga je eerst leren wat de _EventListener_ doet en voor _events_ er in javascript bestaan. Daarna ga je oefenen met het javascript 3 stappenplan in de deeltaak UI Events. 
+
+
+## User Interface Events
 
 In een browser zijn veel verschillende vormen van interactie mogelijk. Deze worden User Interface Events (UI Events) genoemd.
 
@@ -22,7 +26,28 @@ showMoreButton.addEventListener('click', function(){
 });
 ```
 
-### Oefenen met UI Events
+
+### EventListener
+De `EventListener` in javascript 'luistert' naar wat een gebruiker doet op de website. MDN schrijft 
+> ”An EventListener is a function that is called whenever an event of the specified type occurs.”
+
+De EventListener werkt als volgt:
+
+<img width="640" alt="" src="https://github.com/user-attachments/assets/87cd8e17-bcdd-4fe2-8399-7a760fdbbff7" />
+
+Aan een DOM element wordt een _event handler_ gekoppeld. Het _event type_ bepaalt welke interactie wordt opgevangen. De _callback function_ wordt uitgevoerd als het event plaatsvindt. Aan deze functie wordt een _event object_ meegegeven met informatie. 
+
+### Events
+
+### Mouse events
+
+### Keyboard events
+
+
+
+
+
+## Oefenen met UI Events
 
 Om te oefenen met verschillende UI Events, animatie en feedback, hebben we de deeltaak "UI Events" voor je klaargemaakt. Alles wat je hierin leert, kun je daarna toepassen in deze leertaak, voor je opdrachtgever.
 
