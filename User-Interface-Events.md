@@ -37,9 +37,42 @@ De EventListener werkt als volgt:
 
 Aan een DOM element wordt een _event handler_ gekoppeld. Het _event type_ bepaalt welke interactie wordt opgevangen. De _callback function_ wordt uitgevoerd als het event plaatsvindt. Aan deze functie wordt een _event object_ meegegeven met informatie. 
 
-### Eventtypes
+### Event types
 
-### Mouse events
+Bekijk de verschillende events die elementen kunnen afvuren op [https://developer.mozilla.org/docs/Web/API/Element#events](https://developer.mozilla.org/docs/Web/API/Element)
+
+Schrijf met je tafel 5 events op het whiteboard, die je denkt te kunnen gaan gebruiken in je werk en schets er ook een voorbeeld bij.
+
+
+### Event properties
+
+De meeste _events_ hebben standaard _properties_ als ze worden uitgevoerd. Zoals _
+
+```JavaScript
+button.addEventListener("click", (event) => {
+  console.log(event.type);      // "click"
+  console.log(event.target);    // element clicked
+  console.log(event.timeStamp); // when element was created
+});
+```
+
+#### Opdracht Event Properties loggen
+
+Om te leren wat voor properties events hebben ga je de properties loggen in de console. 
+
+Open je code editor en maak een blanco HTML pagina event-properties.html, en sla deze op in jouw i-love-web repo. 
+Voeg een button element aan de HTMl toe. 
+
+Voeg een `<script>` en `</script>` tag onderaan de `<body>` van de HTML pagina.    
+Maak een variabele en querSelect het button element in de DOM.    
+Gebruik bovenstaand JavaScript snippet om te loggen wat de properties 
+
+
+
+
+
+
+Mouse events
 
 ### Keyboard events
 
@@ -57,5 +90,6 @@ Voer de [UI Events deeltaak](https://github.com/fdnd-task/ui-events/) uit, en ga
 
 ### Bronnen
 
-- [If you only know one thing about JavaScript, this is what I would recommend](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/)
-- [UI Events @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events)
+- [Introduction to events, MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events)
+- [UI Events, MDN](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events)
+
