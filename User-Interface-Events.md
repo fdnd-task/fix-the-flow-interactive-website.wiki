@@ -3,7 +3,7 @@ Als een gebruiker interactie heeft met een website, moet je goede feedback tonen
 Om een interactie te coderen gebruik je in javascript het 3 stappenplan. Eerst moet je het element in de DOM selecteren waar je iets mee wil, daarna koppel je daar een event aan, daarna kan je met een CSS class feedback tonen. 
 
 ### Aanpak
-In deze workshop ga je eerst leren wat de _EventListener_ doet en voor _events_ er zoal in javascript bestaan. Daarna ga je oefenen met het javascript 3 stappenplan in de deeltaak UI Events. 
+In deze workshop ga je eerst leren wat de _EventListener_ doet en welke _events_ er zoal in javascript bestaan. Daarna ga je oefenen met het javascript 3 stappenplan in de deeltaak UI Events, die gaan we woensdag in de workshop bespreken. 
 
 
 ## User Interface Events
