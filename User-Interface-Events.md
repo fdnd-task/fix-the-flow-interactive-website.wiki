@@ -58,9 +58,11 @@ button.addEventListener("click", (event) => {
 
 ### 🛠️ Demo Event Properties loggen
 
-Om te leren wat voor properties events hebben ga je de properties loggen in de console. 
+Om te leren wat voor properties events hebben ga je een demo maken en de event properties loggen in de console. 
 
-Open je code editor en maak een blanco HTML pagina event-properties.html, en sla deze op in jouw i-love-web repo. 
+Console.log() is je vriend…
+
+Open je code editor en maak een blanco HTML pagina met de naam event-properties.html, en sla deze op in jouw i-love-web repo. 
 Voeg een button element aan de HTML toe.    
 Voeg een `<script>` en `</script>` tag onderaan de `<body>` van de HTML pagina.    
 
