@@ -1,141 +1,107 @@
-Feedback en Feedforward leren ontwerpen en bouwen voor formulieren. 
+# Workshop Form States
 
-In Sprint 4 ben je begonnen met het maken van formulierelementen. Misschien heb je er ook al een paar toegepast voor je opdrachtgever; filters, een contactformulier, een zoekveld, een chatformulier, een reactieformulier, etc. Met een goede basis in HTML maak je ze voor iedereen _Toegankelijk_ en bruikbaar. En met CSS zorg je dat de verschillende _states_ in de huisstijl van de opdrachtgever vormgegeven worden.
+Feedback en feedforward leren ontwerpen en bouwen voor formulieren.
 
-In HTML kun je ook al een aantal extra regels meegeven als attribuut. Of een invoerveld vereist is bijvoorbeeld (met het `required` attribuut). Hiermee voegen we _validatie_ aan een formulier toe (niet te verwarren met HTML validatie, wat weer wat anders is). Deze extra validatieregels zorgen ervoor dat een formulier prettiger te gebruiken is. Browsers bieden een hoop extra's in CSS en JS rondom het valideren van formulieren.
+In Sprint 4 ben je begonnen met het maken van formulierelementen. Misschien heb je er ook al een paar toegepast voor je opdrachtgever: filters, een contactformulier, een zoekveld, een chatformulier of een reactieformulier. Met een goede basis in HTML maak je formulieren toegankelijk en bruikbaar. Met CSS geef je de verschillende *states* vorm in de huisstijl van de opdrachtgever.
+
+In HTML kun je extra regels meegeven als attribuut. Met `required` geef je bijvoorbeeld aan dat een invoerveld verplicht is. Zulke regels vormen een basis voor formuliervalidatie. Browsers bieden daarnaast mogelijkheden in CSS en JavaScript om validatie en feedback verder vorm te geven.
 
 Probeer na deze workshop de nieuwe kennis over formuliervalidatie toe te passen in je huidige project.
 
-
 ## Aanpak
 
-We gaan weer een klein experiment maken: een formulier met daarin een vereist element. Als je het formulier probeert te versturen, valideert de browser het formulier, en toont deze een standaard melding. Dit ziet er in verschillende browsers verschillend uit. De standaard teksten verschillen ook per browser.
+In deze workshop leer je hoe ingebouwde HTML-validatie werkt en welke rol het `invalid` event en CSS-pseudo-classes spelen. Daarna maak je drie demo’s. Je onderzoekt eerst de standaard feedback van de browser, past daarna de melding aan met JavaScript en geeft ten slotte de verschillende form states vorm met CSS.
 
-En aangezien we net met JavaScript en _events_ zijn begonnen, gaan we de standaard feedback van de browser aanpassen, zodra er een `invalid` event wordt afgevuurd door de browser.
+## Form States
 
-<img width="1280" height="274" alt="image" src="https://github.com/user-attachments/assets/e36a5dcd-26e0-4641-b855-2c72f4b38070" />
-<img width="1280" height="350" alt="image" src="https://github.com/user-attachments/assets/e5500678-6211-4e97-b5a1-77b66d8a78da" />
+Een form state is de toestand waarin een formulierveld zich bevindt. Een veld kan bijvoorbeeld verplicht en nog leeg zijn, of juist een geldige invoer bevatten. Duidelijke feedback helpt gebruikers te begrijpen wat er aan de hand is en wat ze kunnen doen.
 
+### Formuliervalidatie in HTML
 
+Om de ingebouwde formuliervalidatie van een browser te gebruiken, heb je een `<form>`-element nodig. Met attributen zoals `required` geef je validatieregels mee aan een veld. Als een gebruiker het formulier probeert te versturen terwijl de invoer niet aan die regels voldoet, blokkeert de browser de verzending en toont feedback.
 
-## Verschillende browsers
+De standaardmelding en de vormgeving ervan kunnen per browser verschillen. De styling maakt voor de eerste demo niet uit.
 
-Als frontender is het verstandig om zoveel mogelijk browsers te verzamelen, ook op je telefoon. Jouw eindgebruikers hebben _waarschijnlijk_ namelijk ook een andere browser dan jij.
+![Voorbeeld van standaardfeedback bij formuliervalidatie](https://github.com/user-attachments/assets/e36a5dcd-26e0-4641-b855-2c72f4b38070)
 
+![Nog een voorbeeld van feedback bij formuliervalidatie](https://github.com/user-attachments/assets/e5500678-6211-4e97-b5a1-77b66d8a78da)
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/4c98475b-1769-4585-a0b1-b4acf2884d48" />
+### Het `invalid` event gebruiken
 
+Formuliervelden kunnen een `invalid` event afvuren wanneer de browser vaststelt dat een veld niet aan de validatieregels voldoet. Met een `EventListener` kun je naar dit event luisteren. Vervolgens kun je bijvoorbeeld met `setCustomValidity()` een eigen melding instellen.
 
-Dus download [Firefox](https://www.firefox.com/), [Chrome](https://www.google.com/chrome/), [Arc](https://arc.net/download), [Edge](https://www.microsoft.com/edge/), [Vivaldi](https://vivaldi.com/download/), [Brave](https://brave.com/download/), [Samsung Internet](https://www.samsung.com/nl/apps/samsung-internet/), [Polypane](https://polypane.app/), [Orion](https://orionbrowser.com/), [Dolphin](https://dolphin.com/), [Zen Browser](https://zen-browser.app/), [LibreWolf](https://librewolf.net/), [Servo](https://servo.org/download/) etc.
+Een eigen melding blijft actief totdat je die wist. Daarvoor roep je `setCustomValidity('')` aan, bijvoorbeeld zodra de gebruiker het veld aanpast.
 
-Maar ook [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/) (als je op een Mac zit), [Firefox Nightly](https://www.firefox.com/channel/desktop/), [Chrome Canary](https://www.google.com/chrome/canary/), [Edge Canary](https://www.microsoft.com/edge/download/insider) en [Brave Nightly](https://brave.com/download-nightly/), zodat je als frontender klaar bent om nieuwe frontend technieken uit te proberen.
+### Feedback vormgeven met CSS
 
-Schrijf met je tafel op het whiteboard welke browsers jullie geïnstalleerd en uitgeprobeerd hebben. De tafel met de meeste browsers krijgt een cookie melding.
+Met CSS-pseudo-classes kun je formuliervelden vormgeven op basis van hun state. De pseudo-classes `:user-invalid` en `:user-valid` zijn hiervoor bruikbaar. Met de selector `:has()` kun je ook een element vormgeven op basis van een element dat erin staat, bijvoorbeeld een formulier dat een ongeldig veld bevat.
 
+Test deze mogelijkheden in verschillende browsers. De ondersteuning en details van form states kunnen per browser verschillen.
 
-## Formuliervalidatie in HTML
+![Voorbeeld van styling met form states](https://github.com/user-attachments/assets/079cbe2f-30cb-49ef-892b-da46cfd97920)
 
-Maak een nieuw HTML bestand in je _i-love-web_ repo, genaamd `validatie.html` (tussen al je andere experimenten). Voeg hier de volgende HTML aan toe.
+### Verschillende browsers
 
-```html
-<form>
-  <label>Zoekterm <input required></label>
-  <button type="submit">Zoek!</button>
-</form>
-```
+Als frontender is het verstandig om je werk in verschillende browsers te testen. Eindgebruikers gebruiken mogelijk een andere browser dan jij. Test waar mogelijk ook op een telefoon.
 
-Om de formuliervalidatie van een browser te kunnen gebruiken, heb je altijd een `<form>` tag nodig. De styling maakt voor dit voorbeeld niet uit. Onderaan deze workshop staan nog een aantal bronnen voor het vormgeven en stylen van goede formulierelementen, mocht je deze nodig hebben in je project.
+![Voorbeeld van verschillende browsers](https://github.com/user-attachments/assets/4c98475b-1769-4585-a0b1-b4acf2884d48)
 
-Sla je HTML op en probeer het formulier te versturen in verschillende browsers.
+Je kunt bijvoorbeeld testen met [Firefox](https://www.firefox.com/), [Chrome](https://www.google.com/chrome/), [Arc](https://arc.net/download), [Edge](https://www.microsoft.com/edge/), [Vivaldi](https://vivaldi.com/download/), [Brave](https://brave.com/download/), [Samsung Internet](https://www.samsung.com/nl/apps/samsung-internet/), [Polypane](https://polypane.app/), [Orion](https://orionbrowser.com/), [Dolphin](https://dolphin.com/), [Zen Browser](https://zen-browser.app/), [LibreWolf](https://librewolf.net/) en [Servo](https://servo.org/download/). Voor het uitproberen van nieuwe frontendtechnieken bestaan ook testversies, zoals [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/) voor Mac, [Firefox Nightly](https://www.firefox.com/channel/desktop/), [Chrome Canary](https://www.google.com/chrome/canary/), [Edge Canary](https://www.microsoft.com/edge/download/insider) en [Brave Nightly](https://brave.com/download-nightly/).
 
-### Bronnen
+## 🛠️ Demo 1 — Ingebouwde formuliervalidatie
 
-- [Client-side form validation: Using built-in form validation @ MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation#using_built-in_form_validation)
-- [Form Validation Part 1: Constraint Validation in HTML @ CSS Tricks](https://css-tricks.com/form-validation-part-1-constraint-validation-html/)
+Maak in je `i-love-web`-repo een nieuw HTML-bestand met de naam `validatie.html`. Voeg een formulier toe met een label, een zoekveld en een verzendknop. Maak het zoekveld verplicht met het `required`-attribuut.
 
+Sla het bestand op en probeer het formulier te versturen zonder een zoekterm in te vullen. Vul het daarna wel in en verstuur het opnieuw. Let op wat de browser doet en welke melding wordt getoond.
 
-## Het `invalid` event gebruiken
-
-Zoals je deze en vorige week hebt geleerd, biedt je browser een hoop _events_. Je kunt naar events luisteren met `addEventListener`. Zo hebben formuliervelden een `invalid` _event_, dat wordt afgevuurd zodra de browser een veld niet door de validatie laat komen. Je kunt vervolgens vragen aan de browser _waarom_ dat veld _invalid_ was, maar je kunt ook de _feedback_ op dat moment aanpassen. Zet bijvoorbeeld het volgende script in je HTML. Meestal doen we dat via een apart bestand, maar voor kleine experimenten werkt dit ook:
-
-```html
-<script type="module">
-// Stap 1: zoek de input en stop die in een variabele
-let inputElement = document.querySelector('input');
-
-// Stap 2: luister naar het invalid event, en wacht tot dat afgevuurd wordt..
-inputElement.addEventListener('invalid', function() {
-
-  // Stap 3: pas de tekst in de validatiemelding aan
-  inputElement.setCustomValidity('Dit veld mag niet leeg zijn hoor..');
-
-});
-</script>
-```
-
-Sla dit op, en test het in je nieuwe favoriete browser.
-
-Met JavaScript kun je dus aangepaste feedback geven!
-
-Om het écht goed te krijgen, moet je nog wat extra werk doen, maar je weet nu in ieder geval hoe je het driestappenplan op een totaal ander onderwerp en _event_ kunt toepassen. Als je hier meer mee wilt doen in de opdracht voor de opdrachtgever, of in je eigen I Love Web website, klik dan vooral door naar de bronnen op MDN.
+Test het formulier in verschillende browsers, bijvoorbeeld op je computer en telefoon. Vergelijk de feedback die je ziet. Schrijf met je tafel op het whiteboard welke browsers jullie hebben geïnstalleerd en uitgeprobeerd. De tafel met de meeste browsers krijgt een cookie-melding.
 
 ### Bronnen
 
-- [setCustomValidity() method @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/setCustomValidity)
-- [input.validity property @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/validity)
-- [ValidityState @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/ValidityState)
-- [invalid event @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/invalid_event)
-- [Form Validation Part 2: The Constraint Validation API (JavaScript) @ CSS Tricks](https://css-tricks.com/form-validation-part-2-constraint-validation-api-javascript/)
+- [Client-side form validation: Using built-in form validation — MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation#using_built-in_form_validation)
+- [Form Validation Part 1: Constraint Validation in HTML — CSS-Tricks](https://css-tricks.com/form-validation-part-1-constraint-validation-html/)
 
+## 🛠️ Demo 2 — Aangepaste feedback met JavaScript
 
-## Feedback van formuliervelden vormgeven en stylen
+Pas in deze demo de standaard feedback van de browser aan wanneer het `invalid` event wordt afgevuurd.
 
-Vooral de `:user-invalid` en `:user-valid` _pseudo-classes_ werken goed samen met bovenstaande HTML en JS. Vrijwel alles rondom de feedback en feedforward van formuliervalidatie is met deze bouwstenen te maken. Zeker als je de `:has()` _selector_ hierin combineert. Voeg dit bijvoorbeeld eens toe aan je HTML, en probeer het formulier te versturen. Meestal voegen we CSS toe via een extern bestand, maar voor kleine experimenten werkt dit ook:
+Voeg een JavaScript-module toe aan `validatie.html`. Selecteer daarin het verplichte zoekveld. Koppel een EventListener aan het `invalid` event en stel daarin met `setCustomValidity()` een eigen melding in. Koppel ook een EventListener aan het `input` event, zodat je de eigen melding wist zodra de gebruiker het veld aanpast.
 
-```html
-<style>
-form:has(:user-invalid) {
-  background: #faa;
-}
-</style>
-```
+Probeer het formulier opnieuw te versturen zonder iets in te vullen. De browser gebruikt nu de eigen melding. Typ daarna iets in het veld en verstuur het formulier opnieuw. `setCustomValidity('')` wist een eerder ingestelde melding. Als je die melding niet wist, blijft het veld ongeldig, ook wanneer de gebruiker de invoer heeft aangepast.
 
-<img width="640" height="350" alt="image" src="https://github.com/user-attachments/assets/079cbe2f-30cb-49ef-892b-da46cfd97920" />
-
-
-Formuliervelden zelf consistent vormgeven is een vak apart, en biedt soms uitdagingen. Hieronder staan een aantal bronnen, die je gaan helpen bij het oplossen van styling problemen. Lees ook vooral het eerste artikel door, als je meer wilt leren over wat formuliervelden _usable_ maakt.
+Pas de melding aan naar een tekst die duidelijk uitlegt wat de gebruiker moet doen. Test de melding daarna in verschillende browsers.
 
 ### Bronnen
 
-- [Form design; Best practice, research insights and examples](https://web.archive.org/web/20250219081734/https://gerireid.com/forms.html)
-- [Styling web forms @ MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Styling_web_forms)
-- [UI pseudo-classes @ MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/UI_pseudo-classes)
-- [:user-invalid @ MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid)
-- [:user-valid @ MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-valid)
-- [:has() @ MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:has)
-- [Advanced form styling @ MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Advanced_form_styling)
+- [`setCustomValidity()` — MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/setCustomValidity)
+- [`input.validity` — MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/validity)
+- [`ValidityState` — MDN](https://developer.mozilla.org/en-US/docs/Web/API/ValidityState)
+- [`invalid` event — MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/invalid_event)
+- [Form Validation Part 2: The Constraint Validation API (JavaScript) — CSS-Tricks](https://css-tricks.com/form-validation-part-2-constraint-validation-api-javascript/)
 
-💡 Wist je trouwens dat checkboxjes en radio elementen al meer dan 30 jaar die vorm hebben? En dat veel mensen dus gewend zijn aan de _feedforward_ die vierkantjes en rondjes binnen formulieren bieden?
+## 🛠️ Demo 3 — Form states vormgeven met CSS
 
+Voeg CSS toe aan `validatie.html` om verplichte invoervelden met de pseudo-class `:user-invalid` een andere rand te geven dan geldige velden met `:user-valid`. Gebruik daarnaast `:has()` om het formulier een aangepaste achtergrond te geven zodra het een ongeldig veld bevat.
+
+Probeer het formulier te versturen zonder een zoekterm in te vullen. Vul het daarna in en kijk hoe de weergave verandert. Test de CSS ook in de browsers die je bij de eerste demo hebt gebruikt.
+
+Voeg onder het zoekformulier een tweede formulier toe met een `fieldset`, een `legend` en drie radio-opties. Geef de radio-inputs dezelfde `name` en maak de keuze verplicht. Voeg een verzendknop toe. Test de standaardvalidatie van de browser en kijk hoe de CSS op de states reageert.
+
+💪 **Extra uitdaging:** probeer ook voor de radiogroep een eigen validatiemelding met JavaScript te maken. Wis een ingestelde melding met `setCustomValidity('')` zodra de gebruiker een keuze maakt.
+
+### Bronnen
+
+- [Form design: Best practice, research insights and examples](https://web.archive.org/web/20250219081734/https://gerireid.com/forms.html)
+- [Styling web forms — MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Styling_web_forms)
+- [UI pseudo-classes — MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/UI_pseudo-classes)
+- [`:user-invalid` — MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid)
+- [`:user-valid` — MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-valid)
+- [`:has()` — MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:has)
+- [Advanced form styling — MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Advanced_form_styling)
 - [In Loving Memory of Square Checkbox](https://tonsky.me/blog/checkbox/)
 
+💡 Wist je dat checkboxen en radio-elementen al meer dan dertig jaar ongeveer dezelfde vorm hebben? Veel mensen zijn daardoor gewend aan de feedforward die vierkantjes en rondjes in formulieren bieden.
 
-## Extra uitdaging?
+## Oefenen met Form States
 
-Voeg de volgende HTML toe aan `validatie.html`:
-
-```html
-<form>
-  <fieldset>
-    <legend>Selecteer een optie</legend>
-
-    <label><input type="radio" name="option" required> Optie 1</label>
-    <label><input type="radio" name="option" required> Optie 2</label>
-    <label><input type="radio" name="option" required> Optie 3</label>
-
-    <input type="submit" value="Verstuur">
-  </fieldset>
-</form>
-```
-
-Door radio inputs dezelfde `name` en een `required` attribuut te geven, worden die ook gevalideerd tijdens een _form submit_. Test de standaard formuliervalidatie van de browser en probeer ook deze tekst te overschrijven met JavaScript. Hou er rekening mee dat je `setCustomValidity()` ook weer moet aanroepen met een lege string (`''`), omdat je hiermee de browser validatie overschreven hebt.
+Pas de kennis over formuliervalidatie, feedback en feedforward toe in je huidige project. Bedenk welke invoer vereist is, welke feedback de gebruiker nodig heeft en hoe de verschillende states passen bij de huisstijl van je opdrachtgever.
