@@ -1,5 +1,3 @@
-# Workshop Form States
-
 Feedback en feedforward leren ontwerpen en bouwen voor formulieren.
 
 In Sprint 4 ben je begonnen met het maken van formulierelementen. Misschien heb je er ook al een paar toegepast voor je opdrachtgever: filters, een contactformulier, een zoekveld, een chatformulier of een reactieformulier. Met een goede basis in HTML maak je formulieren toegankelijk en bruikbaar. Met CSS geef je de verschillende *states* vorm in de huisstijl van de opdrachtgever.
