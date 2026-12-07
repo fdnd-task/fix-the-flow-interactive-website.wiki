@@ -6,7 +6,7 @@ In HTML kun je extra regels meegeven als attribuut. Met `required` geef je bijvo
 
 Probeer na deze workshop de nieuwe kennis over formuliervalidatie toe te passen in je huidige project.
 
-## Aanpak
+### Aanpak
 
 In deze workshop leer je hoe ingebouwde HTML-validatie werkt en welke rol het `invalid` event en CSS-pseudo-classes spelen. Daarna maak je drie demo’s. Je onderzoekt eerst de standaard feedback van de browser, past daarna de melding aan met JavaScript en geeft ten slotte de verschillende form states vorm met CSS.
 
