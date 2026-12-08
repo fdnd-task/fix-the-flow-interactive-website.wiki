@@ -8,7 +8,7 @@ Probeer na deze workshop de nieuwe kennis over formuliervalidatie toe te passen 
 
 ### Aanpak
 
-In deze workshop leer je hoe ingebouwde HTML-validatie werkt en welke rol het `invalid` event en CSS-pseudo-classes spelen. Daarna maak je drie demo’s. Je onderzoekt eerst de standaard feedback van de browser, past daarna de melding aan met JavaScript en geeft ten slotte de verschillende form states vorm met CSS.
+In deze workshop leer je hoe ingebouwde HTML-validatie werkt en welke rol het `invalid` event en CSS-pseudo-classes spelen. Daarna maak je drie demo’s. Je onderzoekt eerst de standaard feedback van de browser,  daarna geef je de verschillende form states vorm met CSS en ten slotte pas je de standaard error melding aan met JavaScript. 
 
 ## Form States
 
@@ -59,8 +59,6 @@ Voeg onder het zoekformulier een tweede formulier toe met een `fieldset`, een `l
 
 💪 **Extra uitdaging:** gebruik `:has()` om het formulier een aangepaste achtergrond te geven zodra het een ongeldig veld bevat.
 
-💪 **Extra uitdaging:** probeer ook voor de radiogroep een eigen validatiemelding met JavaScript te maken. Wis een ingestelde melding met `setCustomValidity('')` zodra de gebruiker een keuze maakt.
-
 ### Bronnen
 - [`:user-invalid` — MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid)
 - [`:user-valid` — MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-valid)
@@ -89,6 +87,8 @@ Probeer het formulier opnieuw te versturen zonder iets in te vullen. De browser 
 Pas de melding aan naar een tekst die duidelijk uitlegt wat de gebruiker moet doen. Test de melding daarna in verschillende browsers.
 
 💪 **Extra uitdaging:** check telkens het aantal ingevoerde karakters met het `input` event en geef een door jou gekozen foutmelding
+
+💪 **Extra uitdaging:** probeer ook voor de radiogroep een eigen validatiemelding met JavaScript te maken. Wis een ingestelde melding met `setCustomValidity('')` zodra de gebruiker een keuze maakt.
 
 ### Bronnen
 
