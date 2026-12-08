@@ -80,7 +80,7 @@ Een eigen melding blijft actief totdat je die wist. Daarvoor roep je `setCustomV
 
 Pas in deze demo de standaard feedback van de browser aan wanneer het `invalid` event wordt afgevuurd.
 
-Voeg een JavaScript-module toe aan `validatie.html`. Selecteer daarin het verplichte zoekveld. Koppel een EventListener aan het `invalid` event en stel daarin met `setCustomValidity()` een zelfgekozen melding in. Koppel ook een EventListener aan het `input` event, zodat je de zelf gekozen melding wist zodra de gebruiker het veld aanpast.
+Voeg een JavaScript bestand toe aan `validatie.html`. Selecteer daarin het verplichte zoekveld. Koppel een EventListener aan het `invalid` event en stel daarin met `setCustomValidity()` een zelfgekozen melding in. Koppel ook een EventListener aan het `input` event, zodat je de zelf gekozen melding wist zodra de gebruiker het veld aanpast.
 
 Probeer het formulier opnieuw te versturen zonder iets in te vullen. De browser gebruikt nu de zelfgekozen melding. Typ daarna iets in het veld en verstuur het formulier opnieuw. `setCustomValidity('')` wist een eerder ingestelde melding. Als je die melding niet wist, blijft het veld ongeldig, ook wanneer de gebruiker de invoer heeft aangepast.
 
@@ -91,13 +91,12 @@ Pas de melding aan naar een tekst die duidelijk uitlegt wat de gebruiker moet do
 💪 **Extra uitdaging:** probeer ook voor de radiogroep een eigen validatiemelding met JavaScript te maken. Wis een ingestelde melding met `setCustomValidity('')` zodra de gebruiker een keuze maakt.
 
 ### Bronnen
-
+- [`invalid` event — MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/invalid_event)
 - [`setCustomValidity()` — MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/setCustomValidity)
+
 <!-- [`input.validity` — MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/validity)
 - [`ValidityState` — MDN](https://developer.mozilla.org/en-US/docs/Web/API/ValidityState)
-- [`invalid` event — MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/invalid_event)
 - [Form Validation Part 2: The Constraint Validation API (JavaScript) — CSS-Tricks](https://css-tricks.com/form-validation-part-2-constraint-validation-api-javascript/)-->
-
 
 
 ## Oefenen met Form States
