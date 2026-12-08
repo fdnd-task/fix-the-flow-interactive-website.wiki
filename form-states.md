@@ -74,6 +74,9 @@ Voeg onder het zoekformulier een tweede formulier toe met een `fieldset`, een `l
 
 ## 🛠️ Demo 3 — Aangepaste feedback met JavaScript
 
+<img width="961" height="301" alt="image" src="https://github.com/user-attachments/assets/eb4ef840-a669-401c-b245-0c0ca9b212f3" />
+
+
 Formuliervelden kunnen een `invalid` event afvuren wanneer de browser vaststelt dat een veld niet aan de validatieregels voldoet. Met een `EventListener` kun je naar dit event luisteren. Vervolgens kun je bijvoorbeeld met `setCustomValidity()` een eigen melding instellen.
 
 Een eigen melding blijft actief totdat je die wist. Daarvoor roep je `setCustomValidity('')` aan, bijvoorbeeld zodra de gebruiker het veld aanpast.
