@@ -57,7 +57,9 @@ Pseudo-klassen zijn CSS-selectors die een element stijlen op basis van een bepaa
 Hier staan ze allemaal: 
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-classes
 
-De pseudo-classes `:user-valid` en `:user-invalid` zijn kan je gebruiken om states van het formulier vorm te geven. 
+De pseudo-classes `:user-valid` en `:user-invalid`  kan je gebruiken om states van het formulier vorm te geven. 
+
+Hieronder een voorbeeld die een goede invoer groen maakt, en voor een foutieve invoer rode feedback geeft:
 
 ```css
 
@@ -78,7 +80,7 @@ input:user-valid + span::before {
 
 
 
-Test deze mogelijkheden in verschillende browsers. De ondersteuning en details van form states kunnen per browser verschillen.
+Naar test deze mogelijkheden altijd in verschillende browsers. De ondersteuning en details van form states kunnen per browser verschillen.
 
 
 ### 🛠️ Demo user-valid en user-invalid
