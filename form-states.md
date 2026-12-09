@@ -2,13 +2,14 @@ Feedback en feedforward leren ontwerpen en bouwen voor formulieren.
 
 In Sprint 4 ben je begonnen met het maken van formulierelementen. Misschien heb je er ook al een paar toegepast voor je opdrachtgever: filters, een contactformulier, een zoekveld, een chatformulier of een reactieformulier. Met een goede basis in HTML maak je formulieren toegankelijk en bruikbaar. Met CSS geef je de verschillende *states* vorm in de huisstijl van de opdrachtgever.
 
-In HTML kun je extra regels meegeven als attribuut. Met `required` geef je bijvoorbeeld aan dat een invoerveld verplicht is. Zulke regels vormen een basis voor formuliervalidatie. Browsers bieden daarnaast mogelijkheden in CSS en JavaScript om validatie en feedback verder vorm te geven.
+<!--In HTML kun je extra regels meegeven als attribuut. Met `required` geef je bijvoorbeeld aan dat een invoerveld verplicht is. Zulke regels vormen een basis voor formuliervalidatie. Browsers bieden daarnaast mogelijkheden in CSS en JavaScript om validatie en feedback verder vorm te geven.-->
 
-Probeer na deze workshop de nieuwe kennis over formuliervalidatie toe te passen in je huidige project.
 
 ### Aanpak
 
 In deze workshop leer je hoe ingebouwde HTML-validatie werkt en welke rol het `invalid` event en CSS-pseudo-classes spelen. Daarna maak je drie demo’s. Je onderzoekt eerst de standaard feedback van de browser,  daarna geef je de verschillende form states vorm met CSS en ten slotte pas je de standaard error melding aan met JavaScript. 
+
+Probeer na deze workshop de nieuwe kennis over formuliervalidatie toe te passen in je huidige project.
 
 ## Form States
 
