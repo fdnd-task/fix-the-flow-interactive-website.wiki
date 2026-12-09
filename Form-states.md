@@ -131,11 +131,11 @@ Dat ziet er bijvoorbeeld zo uit:
 input.setCustomValidity("You gotta fill this out, yo!");
 
 ```
-<!-- ![Voorbeeld custom feedback met javascript](https://github.com/user-attachments/assets/079cbe2f-30cb-49ef-892b-da46cfd97920) -->
+![Voorbeeld custom feedback met javascript](https://github.com/user-attachments/assets/079cbe2f-30cb-49ef-892b-da46cfd97920)
 
 <!-- Een eigen melding blijft actief totdat je die wist. Daarvoor roep je `setCustomValidity('')` aan, bijvoorbeeld zodra de gebruiker het veld aanpast.-->
 
-<img width="961" height="301" alt="image" src="https://github.com/user-attachments/assets/eb4ef840-a669-401c-b245-0c0ca9b212f3" />
+<!-- <img width="961" height="301" alt="image" src="https://github.com/user-attachments/assets/eb4ef840-a669-401c-b245-0c0ca9b212f3" /> -->
 
 
 
