@@ -91,9 +91,15 @@ Gebruik de pseudo-classes `:user-valid` en `:user-invalid` om de states van het 
 
 Probeer het formulier te versturen zonder een zoekterm in te vullen. Vul het daarna in en kijk hoe de weergave verandert. Test de CSS ook in de browsers die je bij de eerste demo hebt gebruikt.
 
+Lukt het je ook om feedback te geven als er minimaal 3 karakters moeten worden ingevuld? Tip gebruik het `min-length` attribuut. 
+
 Voeg onder het zoekformulier een tweede formulier toe met een `fieldset`, een `legend` en drie radio-opties. Geef de radio-inputs dezelfde `name` en maak de keuze verplicht. Voeg een verzendknop toe. Test de standaardvalidatie van de browser en kijk hoe de CSS op de states reageert.
 
 💡 Wist je dat checkboxen en radio-elementen al meer dan dertig jaar ongeveer dezelfde vorm hebben? Veel mensen zijn daardoor gewend aan de feedforward die vierkantjes en rondjes in formulieren bieden.
+
+
+💪 **Extra uitdaging:** :invalid en :valid pseudo-classes kan je ook gebruiken op `fieldset` en `form` elementen. Probeer deze states te stylen als de betreffende inputs goed of fout zijn ingevuld.
+
 
 💪 **Extra uitdaging:** Met de selector `:has()` kun je ook een element vormgeven op basis van een element dat erin staat, bijvoorbeeld een formulier dat een ongeldig veld bevat. gebruik `:has()` om het formulier een aangepaste achtergrond te geven zodra het een ongeldig veld bevat.
 
@@ -154,7 +160,8 @@ Probeer het formulier opnieuw te versturen zonder iets in te vullen. De browser 
 
 Pas de melding aan naar een tekst die duidelijk uitlegt wat de gebruiker moet doen. Test de melding daarna in verschillende browsers.
 
-💪 **Extra uitdaging:** check telkens het aantal ingevoerde karakters met het `input` event en geef een door jou gekozen foutmelding
+
+💪 **Extra uitdaging:** met `min-length` kan je aangeven hoeveel karakters minimaal in een input moeten worden ingevoerd, probeer dit eens zelf te maken met JavaScript! 
 
 💪 **Extra uitdaging:** probeer ook voor de radiogroep een eigen validatiemelding met JavaScript te maken. Wis een ingestelde melding met `setCustomValidity('')` zodra de gebruiker een keuze maakt.
 
