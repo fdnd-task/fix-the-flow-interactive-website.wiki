@@ -80,12 +80,12 @@ input:user-valid + span::before {
 
 
 
-Naar test deze mogelijkheden altijd in verschillende browsers. De ondersteuning en details van form states kunnen per browser verschillen.
+Maar test deze mogelijkheden altijd in verschillende browsers. De ondersteuning en details van form states kunnen per browser verschillen.
 
 
 ### 🛠️ Demo user-valid en user-invalid
 
-Voeg nu CSS toe het `validatie.html`. 
+Voeg nu CSS toe aan het `validatie.html` bestand. 
 
 Gebruik de pseudo-classes `:user-valid` en `:user-invalid` om de states van het input element te stylen. 
 
