@@ -17,8 +17,6 @@ Een form state is de toestand waarin een formulierveld zich bevindt. Een veld ka
 
 ### Ingebouwde formuliervalidatie per browser
 
-Als frontender is het verstandig om je werk in verschillende browsers te testen. Eindgebruikers gebruiken mogelijk een andere browser dan jij. Test waar mogelijk ook op een telefoon.
-
 Om de ingebouwde formuliervalidatie van een browser te gebruiken, heb je een `<form>`-element nodig. Met attributen zoals `required` geef je validatieregels mee aan een veld. Als een gebruiker het formulier probeert te versturen terwijl de invoer niet aan die regels voldoet, blokkeert de browser de verzending en toont feedback.
 
 De standaardmelding en de vormgeving ervan kunnen per browser verschillen: 
@@ -31,6 +29,8 @@ De standaardmelding en de vormgeving ervan kunnen per browser verschillen:
 
 
 ### 🛠️ Demo Ingebouwde formuliervalidatie testen
+
+Als frontender is het verstandig om je werk in verschillende browsers te testen. Eindgebruikers gebruiken mogelijk een andere browser dan jij. Test waar mogelijk ook op een telefoon.
 
 <!-- ![Voorbeeld van verschillende browsers](https://github.com/user-attachments/assets/4c98475b-1769-4585-a0b1-b4acf2884d48) -->
 
