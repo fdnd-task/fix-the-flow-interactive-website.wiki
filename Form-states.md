@@ -120,7 +120,11 @@ Formuliervelden kunnen een `invalid` event afvuren wanneer de browser vaststelt 
 ### 3 stappenplan in Javascript
 Heeee, dus je kan dit met het 3 stappenplan van javascript gebruiken ?!?
 
-Query de input waar je iets mee wil doen. Met een `EventListener` kun je naar het `invalid` event luisteren. Vervolgens kun je daar iets mee doen, in plaats van de `classis` kan je met de `setCustomValidity()` een eigen melding instellen.
+Stap 1: Query de input waar je iets mee wil doen. 
+
+Stap 2: Met een `EventListener` kun je naar het `invalid` event luisteren. 
+
+Stap 3: Vervolgens kun je daar iets mee doen, in plaats van de `classList` kan je met de `setCustomValidity()` een eigen melding instellen.
 
 Dat ziet er bijvoorbeeld zo uit: 
 
