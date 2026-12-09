@@ -23,9 +23,11 @@ In het boek *Designing Web Navigation* schrijft James Kalbach:
 
 ### Aanpak
 
-Eerst ga je leren wat straatnaambordjes en bewegwijzering in web design zijn, en waar je op moet letten als je iconen en labels gebruikt. 
+1. Eerst ga je leren wat straatnaambordjes en bewegwijzering in web design zijn
 
-Daarna ga je in groepjes de interactie die je aan het ontwerpen en bouwen bent bespreken.
+2. Vervolgens waar je op moet letten als je iconen en labels gebruikt. 
+
+3. Daarna ga je in groepjes de interactie die je aan het ontwerpen en bouwen bent bespreken.
 
 ## Straatnaambordjes en bewegwijzering
 
@@ -37,7 +39,7 @@ Bewegwijzering zijn bijvoorbeeld de menu-items, daarmee kan een gebruiker ergens
 
 <img width="1024" alt="image" src="https://github.com/user-attachments/assets/459dff93-e563-41ce-8f2b-9b8c1cfd66af" />
 
-
+<img width="961" height="575" alt="image" src="https://github.com/user-attachments/assets/a47d94ed-f188-4113-9798-8e92765e0e8d" />
 
 ## Iconen en labels
 
