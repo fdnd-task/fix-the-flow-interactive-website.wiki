@@ -44,10 +44,10 @@ Wanneer alles is voorbereid, kun je de test starten. Begin met het uitleggen van
 
 Let tijdens het testen op de volgende punten:  
 - **Moedig gebruikers aan om hardop te denken:** Laat ze hun gedachten uitspreken terwijl ze de taak uitvoeren.   
-<img width="1024" height="924" alt="image" src="https://github.com/user-attachments/assets/ef502c33-fd0e-429d-bcd1-d392aae4c295" />
+<img width="1024" alt="" src="https://github.com/user-attachments/assets/ef502c33-fd0e-429d-bcd1-d392aae4c295" />
 
 - **Blijf neutraal:** Beïnvloed gebruikers niet.   
-<img width="1024" height="935" alt="image" src="https://github.com/user-attachments/assets/19b7e366-2005-43c3-9f2c-1dc45112a314" />
+<img width="1024" alt="" src="https://github.com/user-attachments/assets/19b7e366-2005-43c3-9f2c-1dc45112a314" />
 
 
 - **Observeer zonder in te grijpen:** Het is verleidelijk om uitleg te geven als je ziet dat iemand vastloopt, maar juist door te observeren ontdek je waar je ontwerp tekortschiet.  
@@ -55,7 +55,7 @@ Let tijdens het testen op de volgende punten:
   >Gebruiker: *Moet ik op deze knop klikken?*  
   >Jij: *Wat denk je dat er gebeurt als je erop klikt?*
 
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/1b149632-dc0e-43ea-9857-207c2c06452b" />
+<img width="1024" alt="" src="https://github.com/user-attachments/assets/1b149632-dc0e-43ea-9857-207c2c06452b" />
 
 
 
