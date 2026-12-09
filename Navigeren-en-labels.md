@@ -100,22 +100,22 @@ https://www.nngroup.com/articles/mental-models/
 
 Bespreek de testresultaten van de user test die je hebt gedaan met een mentor en 3 studenten. 
 Bespreek de interacties en testen om en om, laat zien wat je hebt getest, wat goed ging en wat nog verbeterd kan worden. 
-(Heb je nog geen user test gedaan, doe dan eerst alsnog de [user test van vrijdag](code-design-review-user-testing.md).)
+(Heb je nog geen user test gedaan, doe dan eerst alsnog de [user test van vrijdag](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki/code-&-design-review-user-testing).)
 
 <!--
 *Heb je de test en de testresultaten goed beschreven in het issue?*
 -->
 
-Schets gezamenlijk hoe je de interactie kan verbeteren door feedback en feedforward toe te passen:
+Ontwerp nu in Figma hoe je de interactie kan verbeteren door feedback en feedforward toe te passen:
 
-- Let op het gebruik van straatnaambordjes en bewegwijzering, noteer deze in de tekening. 
+- Let op het gebruik van straatnaambordjes en bewegwijzering zoals je vandaag heb geleerd. Noteer deze in de tekening. 
 - Let op het gebruik van labels en iconen en pas toe hoe je goede labels ontwerpt.
-- Schets ook de hover-, active- en focus-states van de interactieve elementen.
-- Voeg de tekening met uitleg toe aan het issue met de user story en interactie. (Als je die nog niet hebt, kijk dan nog even naar de [workshop User Interface Design](user-interface-design.md))
+- Voeg ook extra states toe: de hover-, active- en focus-states van de interactieve elementen. Vergeet niet de :user-valid en :user-invalid states voor de formulier elementen.
+- Voeg de tekening met uitleg toe aan het issue met de user story en interactie. (Als je die nog niet hebt, kijk dan nog even naar de [workshop User Interface Design](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki/user-interface-design))
 
 ### Mentoren
 
-Als de mentoren klaar zijn met het helpen van alle eerstejaars, ga dan gezamenlijk dezelfde opdracht doen op jullie werk. 
+Als de mentoren klaar zijn met het helpen van alle eerstejaars, gaan de mentoren dezelfde opdracht doen op de opdracht uit semester 3. 
 
 Bespreek om de beurt het ontwerp dat jullie aan het maken zijn in Figma en in de browser. 
 Schets met elkaar op het whiteboard hoe je de interactie kan verbeteren met behulp van bovenstaande lijst.
