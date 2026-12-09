@@ -128,7 +128,7 @@ Dat ziet er bijvoorbeeld zo uit:
 
 //Stap 3:
 
-input.setCustomValidity("Sorry, maar dit veld mag niet leeg zijn. Echt niet hoor ...");
+input.setCustomValidity("Sorry, maar dit veld mag niet leeg zijn.. Echt niet hoor..");
 
 ```
 ![Voorbeeld custom feedback met javascript](https://github.com/user-attachments/assets/079cbe2f-30cb-49ef-892b-da46cfd97920)
