@@ -38,7 +38,9 @@ De EventListener werkt als volgt:
 Aan een DOM element wordt een _event handler_ gekoppeld. Het _event type_ bepaalt welke interactie wordt opgevangen. De _callback function_ wordt uitgevoerd als het event plaatsvindt. Aan deze functie wordt een _event object_ meegegeven met informatie. 
 
 ### Event types
+Het _event type_ bepaalt welke interactie wordt opgevangen. Je kent de "click" en de "mouseover", maar er zijn er nog veel meer die ja kan gebruiken. 
 
+#### Opdracht
 Bekijk de verschillende events die elementen kunnen afvuren op [https://developer.mozilla.org/docs/Web/API/Element#events](https://developer.mozilla.org/docs/Web/API/Element)
 
 Schrijf met je tafel 5 events op het whiteboard, die je denkt te kunnen gaan gebruiken in je werk en schets er ook een voorbeeld bij.
