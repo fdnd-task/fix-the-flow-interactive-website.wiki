@@ -15,7 +15,7 @@ Probeer na deze workshop de nieuwe kennis over formuliervalidatie toe te passen 
 
 Een form state is de toestand waarin een formulierveld zich bevindt. Een veld kan bijvoorbeeld verplicht en nog leeg zijn, of juist een geldige invoer bevatten. Duidelijke feedback helpt gebruikers te begrijpen wat er aan de hand is en wat ze kunnen doen.
 
-### Ingebouwde formuliervalidatie per browser
+## Ingebouwde formuliervalidatie per browser
 
 Om de ingebouwde formuliervalidatie van een browser te gebruiken, heb je een `<form>`-element nodig. Met attributen zoals `required` geef je validatieregels mee aan een veld. Als een gebruiker het formulier probeert te versturen terwijl de invoer niet aan die regels voldoet, blokkeert de browser de verzending en toont feedback.
 
@@ -25,7 +25,6 @@ De standaardmelding en de vormgeving ervan kunnen per browser verschillen:
 ![Voorbeeld van standaardfeedback bij formuliervalidatie](https://github.com/user-attachments/assets/e36a5dcd-26e0-4641-b855-2c72f4b38070)
 
 ![Nog een voorbeeld van feedback bij formuliervalidatie](https://github.com/user-attachments/assets/e5500678-6211-4e97-b5a1-77b66d8a78da)
-
 
 
 ### 🛠️ Demo Ingebouwde formuliervalidatie testen
@@ -48,45 +47,86 @@ Je kunt bijvoorbeeld testen met [Firefox](https://www.firefox.com/), [Chrome](ht
 - [Client-side form validation: Using built-in form validation — MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation#using_built-in_form_validation)
 <!-- [Form Validation Part 1: Constraint Validation in HTML — CSS-Tricks](https://css-tricks.com/form-validation-part-1-constraint-validation-html/)-->
 
-## 🛠️ Demo 2 — Form states vormgeven met CSS
 
-Met CSS-pseudo-classes kun je formuliervelden vormgeven op basis van hun state. De pseudo-classes `:user-invalid` en `:user-valid` zijn hiervoor bruikbaar. Met de selector `:has()` kun je ook een element vormgeven op basis van een element dat erin staat, bijvoorbeeld een formulier dat een ongeldig veld bevat.
+
+## Form states vormgeven met CSS
+
+Met CSS kun je formuliervelden vormgeven op basis van hun state. Hiervoor gebruik je pseudo-classes. Je kent al meerdere pseudo-classe, zoals `:hover` voor feedback als je de pointer over een interactief element beweegt, en `:focus` als een element focus krijgt door er naar toe te tabben. 
+
+Pseudo-klassen zijn CSS-selectors die een element stijlen op basis van een bepaalde state of positie.
+Hier staan ze allemaal: 
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-classes
+
+De pseudo-classes `:user-valid` en `:user-invalid` zijn kan je gebruiken om states van het formulier vorm te geven. 
+
+```css
+
+input:user-invalid{
+  border: 2px solid red;
+}
+
+input:user-valid {
+  border: 2px solid green;
+}
+
+input:user-valid + span::before {
+  content: "✓";
+  color: green;
+}
+
+```
+
+
 
 Test deze mogelijkheden in verschillende browsers. De ondersteuning en details van form states kunnen per browser verschillen.
 
-![Voorbeeld van styling met form states](https://github.com/user-attachments/assets/079cbe2f-30cb-49ef-892b-da46cfd97920)
 
-Voeg CSS toe aan `validatie.html` om verplichte invoervelden met de pseudo-class `:user-invalid` een andere rand te geven dan geldige velden met `:user-valid`. 
+### 🛠️ Demo user-valid en user-invalid
+
+Voeg nu CSS toe het `validatie.html`. 
+
+Gebruik de pseudo-classes `:user-valid` en `:user-invalid` om de states van het input element te stylen. 
 
 Probeer het formulier te versturen zonder een zoekterm in te vullen. Vul het daarna in en kijk hoe de weergave verandert. Test de CSS ook in de browsers die je bij de eerste demo hebt gebruikt.
 
 Voeg onder het zoekformulier een tweede formulier toe met een `fieldset`, een `legend` en drie radio-opties. Geef de radio-inputs dezelfde `name` en maak de keuze verplicht. Voeg een verzendknop toe. Test de standaardvalidatie van de browser en kijk hoe de CSS op de states reageert.
 
-💪 **Extra uitdaging:** gebruik `:has()` om het formulier een aangepaste achtergrond te geven zodra het een ongeldig veld bevat.
+💡 Wist je dat checkboxen en radio-elementen al meer dan dertig jaar ongeveer dezelfde vorm hebben? Veel mensen zijn daardoor gewend aan de feedforward die vierkantjes en rondjes in formulieren bieden.
+
+💪 **Extra uitdaging:** Met de selector `:has()` kun je ook een element vormgeven op basis van een element dat erin staat, bijvoorbeeld een formulier dat een ongeldig veld bevat. gebruik `:has()` om het formulier een aangepaste achtergrond te geven zodra het een ongeldig veld bevat.
 
 ### Bronnen
 - [`:user-invalid` — MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid)
 - [`:user-valid` — MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:user-valid)
 
-<!-- [Form design: Best practice, research insights and examples](https://web.archive.org/web/20250219081734/https://gerireid.com/forms.html)
+<!-- 
+[Form design: Best practice, research insights and examples](https://web.archive.org/web/20250219081734/https://gerireid.com/forms.html)
 - [Styling web forms — MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Styling_web_forms)
 - [UI pseudo-classes — MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/UI_pseudo-classes)
 - [`:has()` — MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:has)
 - [Advanced form styling — MDN](https://developer.mozilla.org/en-US/docs/Learn/Forms/Advanced_form_styling)
-- [In Loving Memory of Square Checkbox](https://tonsky.me/blog/checkbox/)-->
+- [In Loving Memory of Square Checkbox](https://tonsky.me/blog/checkbox/)
+-->
 
-💡 Wist je dat checkboxen en radio-elementen al meer dan dertig jaar ongeveer dezelfde vorm hebben? Veel mensen zijn daardoor gewend aan de feedforward die vierkantjes en rondjes in formulieren bieden.
 
-## 🛠️ Demo 3 — Aangepaste feedback met JavaScript
+
+## Aangepaste feedback met JavaScript
+
+
+Formuliervelden kunnen een `invalid` event afvuren wanneer de browser vaststelt dat een veld niet aan de validatieregels voldoet. Met een `EventListener` kun je naar dit event luisteren. Vervolgens kun je bijvoorbeeld met `setCustomValidity()` een eigen melding instellen. Dat ziet er bijvoorbeeld zo uit: 
+
+![Voorbeeld custom feedback met javascript](https://github.com/user-attachments/assets/079cbe2f-30cb-49ef-892b-da46cfd97920)
+
+Een eigen melding blijft actief totdat je die wist. Daarvoor roep je `setCustomValidity('')` aan, bijvoorbeeld zodra de gebruiker het veld aanpast.
 
 <img width="961" height="301" alt="image" src="https://github.com/user-attachments/assets/eb4ef840-a669-401c-b245-0c0ca9b212f3" />
 
 
-Formuliervelden kunnen een `invalid` event afvuren wanneer de browser vaststelt dat een veld niet aan de validatieregels voldoet. Met een `EventListener` kun je naar dit event luisteren. Vervolgens kun je bijvoorbeeld met `setCustomValidity()` een eigen melding instellen.
 
-Een eigen melding blijft actief totdat je die wist. Daarvoor roep je `setCustomValidity('')` aan, bijvoorbeeld zodra de gebruiker het veld aanpast.
 
-Pas in deze demo de standaard feedback van de browser aan wanneer het `invalid` event wordt afgevuurd.
+### 🛠️ Demo feedback met JavaScript
+
+Pas in je demo de standaard feedback van de browser aan wanneer het `invalid` event wordt afgevuurd.
 
 Voeg een JavaScript bestand toe aan `validatie.html`. Selecteer daarin het verplichte zoekveld. Koppel een EventListener aan het `invalid` event en stel daarin met `setCustomValidity()` een zelfgekozen melding in. Koppel ook een EventListener aan het `input` event, zodat je de zelf gekozen melding wist zodra de gebruiker het veld aanpast.
 
