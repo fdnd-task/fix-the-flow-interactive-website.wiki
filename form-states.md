@@ -14,29 +14,33 @@ In deze workshop leer je hoe ingebouwde HTML-validatie werkt en welke rol het `i
 
 Een form state is de toestand waarin een formulierveld zich bevindt. Een veld kan bijvoorbeeld verplicht en nog leeg zijn, of juist een geldige invoer bevatten. Duidelijke feedback helpt gebruikers te begrijpen wat er aan de hand is en wat ze kunnen doen.
 
-### Verschillende browsers
+### Ingebouwde formuliervalidatie per browser
 
 Als frontender is het verstandig om je werk in verschillende browsers te testen. Eindgebruikers gebruiken mogelijk een andere browser dan jij. Test waar mogelijk ook op een telefoon.
 
-![Voorbeeld van verschillende browsers](https://github.com/user-attachments/assets/4c98475b-1769-4585-a0b1-b4acf2884d48)
-
-Je kunt bijvoorbeeld testen met [Firefox](https://www.firefox.com/), [Chrome](https://www.google.com/chrome/), [Arc](https://arc.net/download), [Edge](https://www.microsoft.com/edge/), [Vivaldi](https://vivaldi.com/download/), [Brave](https://brave.com/download/), [Samsung Internet](https://www.samsung.com/nl/apps/samsung-internet/), [Polypane](https://polypane.app/), [Orion](https://orionbrowser.com/), [Dolphin](https://dolphin.com/), [Zen Browser](https://zen-browser.app/), [LibreWolf](https://librewolf.net/) en [Servo](https://servo.org/download/). Voor het uitproberen van nieuwe frontendtechnieken bestaan ook testversies, zoals [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/) voor Mac, [Firefox Nightly](https://www.firefox.com/channel/desktop/), [Chrome Canary](https://www.google.com/chrome/canary/), [Edge Canary](https://www.microsoft.com/edge/download/insider) en [Brave Nightly](https://brave.com/download-nightly/).
-
-## 🛠️ Demo 1 — Ingebouwde formuliervalidatie
-
 Om de ingebouwde formuliervalidatie van een browser te gebruiken, heb je een `<form>`-element nodig. Met attributen zoals `required` geef je validatieregels mee aan een veld. Als een gebruiker het formulier probeert te versturen terwijl de invoer niet aan die regels voldoet, blokkeert de browser de verzending en toont feedback.
 
-De standaardmelding en de vormgeving ervan kunnen per browser verschillen. De styling maakt voor de eerste demo niet uit.
+De standaardmelding en de vormgeving ervan kunnen per browser verschillen: 
+<!-- De styling maakt voor de eerste demo niet uit.-->
 
 ![Voorbeeld van standaardfeedback bij formuliervalidatie](https://github.com/user-attachments/assets/e36a5dcd-26e0-4641-b855-2c72f4b38070)
 
 ![Nog een voorbeeld van feedback bij formuliervalidatie](https://github.com/user-attachments/assets/e5500678-6211-4e97-b5a1-77b66d8a78da)
 
+
+
+### 🛠️ Demo Ingebouwde formuliervalidatie testen
+
+<!-- ![Voorbeeld van verschillende browsers](https://github.com/user-attachments/assets/4c98475b-1769-4585-a0b1-b4acf2884d48) -->
+
 Maak in je `i-love-web`-repo een nieuw HTML-bestand met de naam `validatie.html`. Voeg een formulier toe met een label, een zoekveld en een verzendknop. Maak het zoekveld verplicht met het `required`-attribuut.
 
 Sla het bestand op en probeer het formulier te versturen zonder een zoekterm in te vullen. Vul het daarna wel in en verstuur het opnieuw. Let op wat de browser doet en welke melding wordt getoond.
 
-Test het formulier in verschillende browsers, bijvoorbeeld op je computer en telefoon. Vergelijk de feedback die je ziet. Schrijf met je tafel op het whiteboard welke browsers jullie hebben geïnstalleerd en uitgeprobeerd. De tafel met de meeste browsers krijgt een cookie-melding.
+Test het formulier in verschillende browsers, bijvoorbeeld op je computer en telefoon. Vergelijk de feedback die je ziet. Schrijf met je tafel op het whiteboard welke browsers jullie hebben geïnstalleerd en uitgeprobeerd. 
+De tafel met de meeste browsers krijgt een cookie-melding.
+
+Je kunt bijvoorbeeld testen met [Firefox](https://www.firefox.com/), [Chrome](https://www.google.com/chrome/), [Arc](https://arc.net/download), [Edge](https://www.microsoft.com/edge/), [Vivaldi](https://vivaldi.com/download/), [Brave](https://brave.com/download/), [Samsung Internet](https://www.samsung.com/nl/apps/samsung-internet/), [Polypane](https://polypane.app/), [Orion](https://orionbrowser.com/), [Dolphin](https://dolphin.com/), [Zen Browser](https://zen-browser.app/), [LibreWolf](https://librewolf.net/) en [Servo](https://servo.org/download/). Voor het uitproberen van nieuwe frontendtechnieken bestaan ook testversies, zoals [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/) voor Mac, [Firefox Nightly](https://www.firefox.com/channel/desktop/), [Chrome Canary](https://www.google.com/chrome/canary/), [Edge Canary](https://www.microsoft.com/edge/download/insider) en [Brave Nightly](https://brave.com/download-nightly/).
 
 ### Bronnen
 
