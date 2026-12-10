@@ -36,7 +36,7 @@ Voeg je scenario toe aan je user story issue.
 Test je scenario op een echt persoon om te bepalen of gebruikers voldoende context hebben om de taken uit te voeren. Pas onduidelijkheden aan en herhaal de proef-test totdat het scenario helder is. Voer de proef-test uit met een medestudent.  
 
 ### Testen, testen, testen  
-Nu je weet wat je wilt testen, is het tijd om de tests uit te voeren met twee gebruikers. Dit kunnen mentoren of een student **uit een andere squad met een andere opdrachtgever** zijn. Een gebruikerstest levert de meest waardevolle inzichten op wanneer je test met iemand die weinig tot niets weet over jouw project en die je niet goed kent. 
+Nu je weet wat je wilt testen, is het tijd om de tests uit te voeren met twee gebruikers. Dit kunnen mentoren of een student **met een andere opdrachtgever** zijn. Een gebruikerstest levert de meest waardevolle inzichten op wanneer je test met iemand die weinig tot niets weet over jouw project en die je niet goed kent. 
 
 **Voorbereiding is cruciaal**. Zorg ervoor dat je een notitieboekje en pen klaar hebt liggen om observaties vast te leggen. Tijdens de test **beantwoord je geen vragen** en **grijp je niet in**, maar noteer je nauwkeurig wat je opmerkt (zie de afbeeldingen hieronder). Denk daarnaast goed na over het device waarop de gebruiker de test uitvoert. Dit kan een laptop, tablet of smartphone zijn. Overweeg of je wilt dat de gebruiker zijn of haar eigen device gebruikt, of dat je er één ter beschikking stelt. Het type device en de vertrouwdheid van de gebruiker ermee kunnen van invloed zijn op hoe zij jouw ontwerp ervaren.
 
