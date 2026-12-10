@@ -51,7 +51,7 @@ Schrijf met je tafel 5 events op het whiteboard, die je denkt te kunnen gaan geb
 De meeste _events_ hebben standaard _properties_ als ze worden uitgevoerd. Zoals een _type_, _target_ en _timeStamp_
 
 ```js
-button.addEventListener("click", (event) => {
+button.addEventListener("click", function(event) {
   console.log(event.type);      // "click"
   console.log(event.target);    // element clicked
   console.log(event.timeStamp); // when element was created
