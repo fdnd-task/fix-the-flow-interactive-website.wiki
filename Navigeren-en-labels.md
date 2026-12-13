@@ -99,7 +99,7 @@ https://www.nngroup.com/articles/mental-models/
 ## Opdracht User test bespreken
 
 Bespreek de testresultaten van de user test die je hebt gedaan met een mentor en 3 studenten. 
-Bespreek de interacties en testen om en om, laat zien wat je hebt getest, wat goed ging en wat nog verbeterd kan worden. 
+Bespreek om en om de interacties en testen, laat zien wat je hebt getest, wat goed ging en wat nog verbeterd kan worden. 
 (Heb je nog geen user test gedaan, doe dan eerst alsnog de [user test van vrijdag](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki/code-&-design-review-user-testing).)
 
 <!--
@@ -115,10 +115,13 @@ Ontwerp nu in Figma hoe je de interactie kan verbeteren door feedback en feedfor
 
 ### Mentoren
 
-Als de mentoren klaar zijn met het helpen van alle eerstejaars, gaan de mentoren dezelfde opdracht doen op de opdracht uit semester 3. 
+Als de mentoren klaar zijn met het helpen van alle eerstejaars, gaan de mentoren deze opdracht ook doen op de opdracht uit semester 3. 
 
 Bespreek om de beurt het ontwerp dat jullie aan het maken zijn in Figma en in de browser. 
 Schets met elkaar op het whiteboard hoe je de interactie kan verbeteren met behulp van bovenstaande lijst.
+
+
+
 
 
 <!-- 
