@@ -39,7 +39,7 @@ Bewegwijzering zijn bijvoorbeeld de menu-items, daarmee kan een gebruiker ergens
 
 <img width="1024" alt="image" src="https://github.com/user-attachments/assets/459dff93-e563-41ce-8f2b-9b8c1cfd66af" />
 
-<img width="961" height="575" alt="image" src="https://github.com/user-attachments/assets/a47d94ed-f188-4113-9798-8e92765e0e8d" />
+<img width="961" alt="image" src="https://github.com/user-attachments/assets/a47d94ed-f188-4113-9798-8e92765e0e8d" />
 
 ## Iconen en labels
 
