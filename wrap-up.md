@@ -34,11 +34,12 @@ Pak de feedback van de opdrachtgever van de vorige sprint review er nog een keer
 
 Doorloop de workshop uit Sprint 2 voor een goede voorbereiding: https://github.com/fdnd-task/the-client-website/blob/main/docs/sprint-review.md
 
-### Feedback verwerken en backlog aanvullen
+### Feedback verwerken
 
-Alhoewel het voor ons de laatste sprint review is, gaan de tweedejaars de volgende sprints verder met het project in sprint 18. Wat kunnen de tweedejaars met jullie werk? Ook jij hebt iets gemaakt waar de tweedejaars mee verder kunnen.
+Alhoewel het voor ons de laatste sprint review is, pakken we in Sprint 8 van Semester 2 de projecten weer op. Het kan zijn dat jij een verder gaat met een ander project en dat andere studenten het project waar jij nu aanwerkt op gaan pakken. Het is dus zaak om naast een goede readme ook je project board en issues netjes achter te laten. Verwerk de feedback uit de sprint review in een issue en zet het op je project board. Ruim de andere issues uit je project board op door ze naar done of terug naar de backlog.
 
-Voeg na de sprint review feedback van de opdrachtgever toe aan het tweedejaars project door een issue aan te maken. Die kan je hier vinden https://github.com/fdnd-agency. Voeg issues toe met de feedback, uitleg van wat je hebt gepresenteerd, screenshots en een link naar het werk dat je hebt gemaakt. Tag de tweedejaars en bespreek de issues die je hebt toegvoegd.
+
+<!--Voeg na de sprint review feedback van de opdrachtgever toe aan het tweedejaars project door een issue aan te maken. Die kan je hier vinden https://github.com/fdnd-agency. Voeg issues toe met de feedback, uitleg van wat je hebt gepresenteerd, screenshots en een link naar het werk dat je hebt gemaakt. Tag de tweedejaars en bespreek de issues die je hebt toegvoegd.-->
 
 
 
