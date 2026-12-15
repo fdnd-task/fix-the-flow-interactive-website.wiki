@@ -32,7 +32,8 @@ Tijdens de sprint review ga je eerst laten zien welke feedback je hebt verwerkt 
 
 Pak de feedback van de opdrachtgever van de vorige sprint review er nog een keer bij, maak een lijst(je) en noteer welke feedback je hebt verwerkt. Tijdens de Sprint Review ga je stap voor stap de lijst bespreken, benoem de feedback en laat zien hoe je dat hebt opgelost. Vraag wat de opdrachtgever ervan vindt en noteer de opmerkingen. 
 
-Doorloop de workshop uit Sprint 2 voor een goede voorbereiding: https://github.com/fdnd-task/the-client-website/blob/main/docs/sprint-review.md
+Doorloop de workshop uit Sprint 2 voor een goede voorbereiding:   
+https://github.com/fdnd-task/the-client-website/blob/main/docs/sprint-review.md
 
 ### Feedback verwerken
 
