@@ -9,7 +9,7 @@ Omdat je deze sprint een of meerdere interacties hebt gemaakt, kan je deze mooi 
 
 
 #### Titel
-Begin de Readme met een goede titel en een korte uitleg over de opdracht en wat je hebt gemaakt. Dit is het "ontwerpprobleem" en de "oplossing".
+Begin de Readme met een goede titel en een korte uitleg over de opdracht en wat je hebt gemaakt. Dit is het 'ontwerpprobleem' en de 'oplossing'.
 
 #### Beschrijving
 
