@@ -35,7 +35,7 @@ Pak de feedback van de opdrachtgever van de vorige sprint review er nog een keer
 Doorloop de workshop uit Sprint 2 voor een goede voorbereiding:   
 https://github.com/fdnd-task/the-client-website/wiki/sprint-review
 
-### Feedback verwerken
+### Feedback verwerken, issues en project board netjes achterlaten
 
 Alhoewel het voor ons de laatste sprint review is, pakken we in Sprint 8 van Semester 2 de projecten weer op. Het kan zijn dat jij een verder gaat met een ander project en dat andere studenten het project waar jij nu aanwerkt op gaan pakken. Het is dus zaak om naast een goede readme ook je project board en issues netjes achter te laten. Verwerk de feedback uit de sprint review in nieuwe issues en zet ze in je project board in de 'Backlog' kolom. Ruim de andere issues uit je project board op door ze naar done of terug naar de backlog te verplaatsen.
 
